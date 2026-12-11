@@ -1,0 +1,326 @@
+{
+  "dataset": "CALCE University of Maryland, first batch",
+  "official_pages": [
+    "https://calce.umd.edu/battery-data#CS2",
+    "https://calce.umd.edu/battery-data#CX2"
+  ],
+  "recorded_at_cst": "2026-12-07T21:03:17+08:00",
+  "method": "Official HTTPS ZIPs, full HTTP 200 transfers, local SHA-256 and ZIP CRC verification, extraction staged in a sibling directory, original names preserved.",
+  "checksum_provenance": "The reported SHA-256 hashes were computed from the downloaded ZIPs for repeatability and audit; these are local acquisition hashes.",
+  "items": [
+    {
+      "cell": "CS2_33",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CS2_33.zip",
+      "archive_path": "data/raw/calce/cs2/archives/CS2_33.zip",
+      "extracted_path": "data/raw/calce/cs2/extracted/CS2_33",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 22.881945,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CS2_33.zip"
+      },
+      "archive_bytes": 45345047,
+      "archive_sha256": "ce375e3826e840ff0986ceade0d324ba6515f0446697c947353aca097f232505",
+      "zip_entries": 24,
+      "extracted_files": 23,
+      "extracted_bytes": 50952489,
+      "file_extensions": {
+        ".xlsx": 23
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:01:49+08:00"
+    },
+    {
+      "cell": "CS2_34",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CS2_34.zip",
+      "archive_path": "data/raw/calce/cs2/archives/CS2_34.zip",
+      "extracted_path": "data/raw/calce/cs2/extracted/CS2_34",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 20.15272,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CS2_34.zip"
+      },
+      "archive_bytes": 43836986,
+      "archive_sha256": "229dcdc836f140f746c26316569c357b346994fddd3be1223b1e457805c484b4",
+      "zip_entries": 24,
+      "extracted_files": 23,
+      "extracted_bytes": 48674182,
+      "file_extensions": {
+        ".xlsx": 23
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:06+08:00"
+    },
+    {
+      "cell": "CS2_35",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CS2_35.zip",
+      "archive_path": "data/raw/calce/cs2/archives/CS2_35.zip",
+      "extracted_path": "data/raw/calce/cs2/extracted/CS2_35",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 16.51935,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CS2_35.zip"
+      },
+      "archive_bytes": 37056519,
+      "archive_sha256": "84d88cb98a43c02049f16c78806a78ec19084776ea5df8a4b7c2f8f7ba4589e5",
+      "zip_entries": 26,
+      "extracted_files": 25,
+      "extracted_bytes": 41978617,
+      "file_extensions": {
+        ".xlsx": 25
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:01:42+08:00"
+    },
+    {
+      "cell": "CS2_36",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CS2_36.zip",
+      "archive_path": "data/raw/calce/cs2/archives/CS2_36.zip",
+      "extracted_path": "data/raw/calce/cs2/extracted/CS2_36",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 22.30748,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CS2_36.zip"
+      },
+      "archive_bytes": 37881685,
+      "archive_sha256": "2e674f58bb6dc005c73bef10e87edbbd97afd041dde77a1d461a3c4ecac1b027",
+      "zip_entries": 27,
+      "extracted_files": 26,
+      "extracted_bytes": 42621919,
+      "file_extensions": {
+        ".xlsx": 26
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:13+08:00"
+    },
+    {
+      "cell": "CS2_37",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CS2_37.zip",
+      "archive_path": "data/raw/calce/cs2/archives/CS2_37.zip",
+      "extracted_path": "data/raw/calce/cs2/extracted/CS2_37",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 21.240803,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CS2_37.zip"
+      },
+      "archive_bytes": 41513048,
+      "archive_sha256": "8ed8aecbcbea2bcb17f455923a974be01ea21d7389210e1912d177de5b6af4a5",
+      "zip_entries": 28,
+      "extracted_files": 27,
+      "extracted_bytes": 45962775,
+      "file_extensions": {
+        ".xlsx": 27
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:19+08:00"
+    },
+    {
+      "cell": "CS2_38",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CS2_38.zip",
+      "archive_path": "data/raw/calce/cs2/archives/CS2_38.zip",
+      "extracted_path": "data/raw/calce/cs2/extracted/CS2_38",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 18.910219,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CS2_38.zip"
+      },
+      "archive_bytes": 42811100,
+      "archive_sha256": "98787427c10478425efd4f54d823805724daff1d2fcbd822b3a2d7006a1051d8",
+      "zip_entries": 29,
+      "extracted_files": 28,
+      "extracted_bytes": 47889036,
+      "file_extensions": {
+        ".xlsx": 28
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:27+08:00"
+    },
+    {
+      "cell": "CX2_16",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CX2_16.zip",
+      "archive_path": "data/raw/calce/cx2/archives/CX2_16.zip",
+      "extracted_path": "data/raw/calce/cx2/extracted/CX2_16",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 44.6857,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CX2_16.zip"
+      },
+      "archive_bytes": 114750970,
+      "archive_sha256": "e0775bb83cb9469841d9ccc8a4cb7f102cd3750a2a70b9b3e5846df90f4146e0",
+      "zip_entries": 66,
+      "extracted_files": 65,
+      "extracted_bytes": 139520099,
+      "file_extensions": {
+        ".txt": 13,
+        ".xlsx": 52
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:12+08:00"
+    },
+    {
+      "cell": "CX2_33",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CX2_33.zip",
+      "archive_path": "data/raw/calce/cx2/archives/CX2_33.zip",
+      "extracted_path": "data/raw/calce/cx2/extracted/CX2_33",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 38.131008,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CX2_33.zip"
+      },
+      "archive_bytes": 86700450,
+      "archive_sha256": "f4dbca063a3731045b8a631f69532f7f43f0b3ada9736c0cfe3e07302d10b5da",
+      "zip_entries": 49,
+      "extracted_files": 48,
+      "extracted_bytes": 100547398,
+      "file_extensions": {
+        ".txt": 3,
+        ".xlsx": 45
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:54+08:00"
+    },
+    {
+      "cell": "CX2_34",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CX2_34.zip",
+      "archive_path": "data/raw/calce/cx2/archives/CX2_34.zip",
+      "extracted_path": "data/raw/calce/cx2/extracted/CX2_34",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 27.170758,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CX2_34.zip"
+      },
+      "archive_bytes": 65932032,
+      "archive_sha256": "6e4be14140071843891b6a7395c9561754b45036b17e840bae33d253f615939d",
+      "zip_entries": 44,
+      "extracted_files": 43,
+      "extracted_bytes": 73851938,
+      "file_extensions": {
+        ".xlsx": 43
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:01:56+08:00"
+    },
+    {
+      "cell": "CX2_35",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CX2_35.zip",
+      "archive_path": "data/raw/calce/cx2/archives/CX2_35.zip",
+      "extracted_path": "data/raw/calce/cx2/extracted/CX2_35",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 38.161567,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CX2_35.zip"
+      },
+      "archive_bytes": 96794651,
+      "archive_sha256": "043e84ccd518f5e00fcee94ae8d2765ffe25fd11a87e028ad6903a8c61a8f15e",
+      "zip_entries": 49,
+      "extracted_files": 48,
+      "extracted_bytes": 107326085,
+      "file_extensions": {
+        ".xlsx": 48
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:55+08:00"
+    },
+    {
+      "cell": "CX2_36",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CX2_36.zip",
+      "archive_path": "data/raw/calce/cx2/archives/CX2_36.zip",
+      "extracted_path": "data/raw/calce/cx2/extracted/CX2_36",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 35.90769,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CX2_36.zip"
+      },
+      "archive_bytes": 73909895,
+      "archive_sha256": "45b9249cd0353ea0285484868e5a74c54d43c8ed153bf2d40e9376e9a1daf6ad",
+      "zip_entries": 49,
+      "extracted_files": 48,
+      "extracted_bytes": 82408185,
+      "file_extensions": {
+        ".xlsx": 48
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:57+08:00"
+    },
+    {
+      "cell": "CX2_37",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CX2_37.zip",
+      "archive_path": "data/raw/calce/cx2/archives/CX2_37.zip",
+      "extracted_path": "data/raw/calce/cx2/extracted/CX2_37",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 23.176106,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CX2_37.zip"
+      },
+      "archive_bytes": 53311138,
+      "archive_sha256": "d7989beff30881e1d0d50bc2d7c028e8237ca402004ffcefe693bbce35b9776d",
+      "zip_entries": 32,
+      "extracted_files": 31,
+      "extracted_bytes": 59664439,
+      "file_extensions": {
+        ".xlsx": 31
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:02:52+08:00"
+    },
+    {
+      "cell": "CX2_38",
+      "official_url": "https://web.calce.umd.edu/batteries/data/CX2_38.zip",
+      "archive_path": "data/raw/calce/cx2/archives/CX2_38.zip",
+      "extracted_path": "data/raw/calce/cx2/extracted/CX2_38",
+      "attempt_failures": [],
+      "transfer": {
+        "http_status": 200,
+        "attempt": 1,
+        "transfer_seconds": 22.37725,
+        "effective_url": "https://web.calce.umd.edu/batteries/data/CX2_38.zip"
+      },
+      "archive_bytes": 69995480,
+      "archive_sha256": "2bd64c8cc9ffe4f63664caf9ec51889ca32245c321151a361147755ad6f00e3f",
+      "zip_entries": 48,
+      "extracted_files": 47,
+      "extracted_bytes": 77667316,
+      "file_extensions": {
+        ".xlsx": 47
+      },
+      "crc_check": "passed_all_files",
+      "status": "verified",
+      "verified_at_cst": "2026-12-07T21:03:17+08:00"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "dataset": "NASA PCoE Battery Data Set / FY08Q4",
+  "source_type": "Third-party academic archival copy selected for this project, HE-Arc / HES-SO",
+  "primary_catalog": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+  "source_commit": "825edec5d0a879ae7cc723525f6e671c5718b0c5",
+  "source_tree": "https://labinfo.ing.he-arc.ch/gitlab/ticc/16TICc19/nasa-battery-dataset/-/tree/825edec5d0a879ae7cc723525f6e671c5718b0c5/data/BatteryAgingARC-FY08Q4",
+  "alternate_sha256_metadata": "Git LFS OIDs, https://github.com/USTC-AI4EEE/RUL-Mamba/tree/main/Data/NASA_Data",
+  "note": "The four MAT files' expected SHA-256 values had been independently observed in both academic archives. README.txt was checked against HE-Arc repository metadata. NASA official original ZIP hash is not available for comparison.",
+  "verification_method": "curl.exe full GET to a same-directory temporary file, Get-FileHash SHA256 and byte count before and after publication, no replacement of existing files.",
+  "files": [
+    {
+      "relative_path": "data/raw/nasa_pcoe/extracted/fy08q4/B0005.mat",
+      "url": "https://labinfo.ing.he-arc.ch/gitlab/ticc/16TICc19/nasa-battery-dataset/-/raw/825edec5d0a879ae7cc723525f6e671c5718b0c5/data/BatteryAgingARC-FY08Q4/B0005.mat",
+      "expected_sha256_metadata_url": "https://labinfo.ing.he-arc.ch/gitlab/api/v4/projects/ticc%2F16TICc19%2Fnasa-battery-dataset/repository/files/data%2FBatteryAgingARC-FY08Q4%2FB0005.mat?ref=825edec5d0a879ae7cc723525f6e671c5718b0c5",
+      "expected_sha256_header": "X-Gitlab-Content-Sha256",
+      "expected_sha256": "0eae4585baf3f200c09fe24c5ab884f1889679fc75206ca1aa19da704104f0b0",
+      "actual_sha256": "0eae4585baf3f200c09fe24c5ab884f1889679fc75206ca1aa19da704104f0b0",
+      "expected_bytes": 15956874,
+      "actual_bytes": 15956874,
+      "status": "downloaded",
+      "verified": true
+    },
+    {
+      "relative_path": "data/raw/nasa_pcoe/extracted/fy08q4/B0006.mat",
+      "url": "https://labinfo.ing.he-arc.ch/gitlab/ticc/16TICc19/nasa-battery-dataset/-/raw/825edec5d0a879ae7cc723525f6e671c5718b0c5/data/BatteryAgingARC-FY08Q4/B0006.mat",
+      "expected_sha256_metadata_url": "https://labinfo.ing.he-arc.ch/gitlab/api/v4/projects/ticc%2F16TICc19%2Fnasa-battery-dataset/repository/files/data%2FBatteryAgingARC-FY08Q4%2FB0006.mat?ref=825edec5d0a879ae7cc723525f6e671c5718b0c5",
+      "expected_sha256_header": "X-Gitlab-Content-Sha256",
+      "expected_sha256": "fa818ab4db5db8ab21e910b6dd6c3e20d3761bb9672089e1a4de8f96074616c5",
+      "actual_sha256": "fa818ab4db5db8ab21e910b6dd6c3e20d3761bb9672089e1a4de8f96074616c5",
+      "expected_bytes": 16028159,
+      "actual_bytes": 16028159,
+      "status": "downloaded",
+      "verified": true
+    },
+    {
+      "relative_path": "data/raw/nasa_pcoe/extracted/fy08q4/B0007.mat",
+      "url": "https://labinfo.ing.he-arc.ch/gitlab/ticc/16TICc19/nasa-battery-dataset/-/raw/825edec5d0a879ae7cc723525f6e671c5718b0c5/data/BatteryAgingARC-FY08Q4/B0007.mat",
+      "expected_sha256_metadata_url": "https://labinfo.ing.he-arc.ch/gitlab/api/v4/projects/ticc%2F16TICc19%2Fnasa-battery-dataset/repository/files/data%2FBatteryAgingARC-FY08Q4%2FB0007.mat?ref=825edec5d0a879ae7cc723525f6e671c5718b0c5",
+      "expected_sha256_header": "X-Gitlab-Content-Sha256",
+      "expected_sha256": "d022afa086efaf54ab5b63f05220f5be178c8027e2fa8d68589db0e85a441a3b",
+      "actual_sha256": "d022afa086efaf54ab5b63f05220f5be178c8027e2fa8d68589db0e85a441a3b",
+      "expected_bytes": 16049460,
+      "actual_bytes": 16049460,
+      "status": "downloaded",
+      "verified": true
+    },
+    {
+      "relative_path": "data/raw/nasa_pcoe/extracted/fy08q4/B0018.mat",
+      "url": "https://labinfo.ing.he-arc.ch/gitlab/ticc/16TICc19/nasa-battery-dataset/-/raw/825edec5d0a879ae7cc723525f6e671c5718b0c5/data/BatteryAgingARC-FY08Q4/B0018.mat",
+      "expected_sha256_metadata_url": "https://labinfo.ing.he-arc.ch/gitlab/api/v4/projects/ticc%2F16TICc19%2Fnasa-battery-dataset/repository/files/data%2FBatteryAgingARC-FY08Q4%2FB0018.mat?ref=825edec5d0a879ae7cc723525f6e671c5718b0c5",
+      "expected_sha256_header": "X-Gitlab-Content-Sha256",
+      "expected_sha256": "d1e6c923a43ea1c9666b3a90bbb521757a067fd60b4d17dbfaa49c50b179da69",
+      "actual_sha256": "d1e6c923a43ea1c9666b3a90bbb521757a067fd60b4d17dbfaa49c50b179da69",
+      "expected_bytes": 8502218,
+      "actual_bytes": 8502218,
+      "status": "downloaded",
+      "verified": true
+    },
+    {
+      "relative_path": "data/raw/nasa_pcoe/extracted/fy08q4/README.txt",
+      "url": "https://labinfo.ing.he-arc.ch/gitlab/ticc/16TICc19/nasa-battery-dataset/-/raw/825edec5d0a879ae7cc723525f6e671c5718b0c5/data/BatteryAgingARC-FY08Q4/README.txt",
+      "expected_sha256_metadata_url": "https://labinfo.ing.he-arc.ch/gitlab/api/v4/projects/ticc%2F16TICc19%2Fnasa-battery-dataset/repository/files/data%2FBatteryAgingARC-FY08Q4%2FREADME.txt?ref=825edec5d0a879ae7cc723525f6e671c5718b0c5",
+      "expected_sha256_header": "X-Gitlab-Content-Sha256",
+      "expected_sha256": "2b0614ccfdde3ca9c0466ad3e0c03903a1dbe98aec22dbe7ea410219cde51f90",
+      "actual_sha256": "2b0614ccfdde3ca9c0466ad3e0c03903a1dbe98aec22dbe7ea410219cde51f90",
+      "expected_bytes": 2834,
+      "actual_bytes": 2834,
+      "status": "downloaded",
+      "verified": true
+    }
+  ],
+  "checked_at_utc": "2026-12-07T13:01:33Z"
+}

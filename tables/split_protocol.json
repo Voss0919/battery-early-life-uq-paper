@@ -1,0 +1,393 @@
+{
+  "unit": "cell_id",
+  "cycle_random_split": false,
+  "early_window_cycles": {
+    "CALCE": 50,
+    "NASA": 30
+  },
+  "label_path": "data/processed/sustained_eol.parquet",
+  "label_rule": "first of three consecutive retained cycles strictly below the fixed threshold",
+  "label_threshold_ah": {
+    "CALCE-CS2": 0.88,
+    "CALCE-CX2": 1.08,
+    "NASA": 1.5
+  },
+  "filter_candidates": {
+    "voltage_grid_step_v": 0.005,
+    "sg_order": 3,
+    "sg_window_points": [
+      11,
+      21,
+      31
+    ]
+  },
+  "predictors_path": "data/processed/early_cell_features.parquet",
+  "filter_status": "21 points primary; 11 points robustness; 31 points descriptive sensitivity",
+  "primary_sg_window_points": 21,
+  "robustness_sg_window_points": 11,
+  "fit_policy": "Fit any scaler, imputation, feature selection, and data-driven filter/model tuning on training cells only; nest any tuning within training cells. Pooled and plotted test-cell sensitivity is descriptive, not a tuning set for an unbiased performance claim.",
+  "label_policy": "Join by cell_id for supervision/evaluation only. Exclude lifetime fields, EOL and later-cycle information from predictors.",
+  "LOCO": [
+    {
+      "name": "CALCE_LOCO_CS2_33",
+      "train_cells": [
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CS2_33"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CS2_34",
+      "train_cells": [
+        "CS2_33",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CS2_34"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CS2_35",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CS2_35"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CS2_36",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CS2_36"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CS2_37",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CS2_37"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CS2_38",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CS2_38"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CX2_33",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CX2_33"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CX2_34",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CX2_34"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CX2_35",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CX2_35"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CX2_36",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CX2_36"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CX2_37",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CX2_37"
+      ]
+    },
+    {
+      "name": "CALCE_LOCO_CX2_38",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37"
+      ],
+      "test_cells": [
+        "CX2_38"
+      ]
+    },
+    {
+      "name": "NASA_LOCO_B0005",
+      "train_cells": [
+        "B0006",
+        "B0007",
+        "B0018"
+      ],
+      "test_cells": [
+        "B0005"
+      ]
+    },
+    {
+      "name": "NASA_LOCO_B0006",
+      "train_cells": [
+        "B0005",
+        "B0007",
+        "B0018"
+      ],
+      "test_cells": [
+        "B0006"
+      ]
+    },
+    {
+      "name": "NASA_LOCO_B0007",
+      "train_cells": [
+        "B0005",
+        "B0006",
+        "B0018"
+      ],
+      "test_cells": [
+        "B0007"
+      ]
+    },
+    {
+      "name": "NASA_LOCO_B0018",
+      "train_cells": [
+        "B0005",
+        "B0006",
+        "B0007"
+      ],
+      "test_cells": [
+        "B0018"
+      ]
+    }
+  ],
+  "Cross-Condition": [
+    {
+      "name": "1C_to_0.5C",
+      "train_cells": [
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_34",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CX2_33",
+        "CX2_35"
+      ]
+    },
+    {
+      "name": "0.5C_to_1C",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CX2_33",
+        "CX2_35"
+      ],
+      "test_cells": [
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38",
+        "CX2_34",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ]
+    },
+    {
+      "name": "CS2_to_CX2",
+      "train_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38"
+      ],
+      "test_cells": [
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ]
+    },
+    {
+      "name": "CX2_to_CS2",
+      "train_cells": [
+        "CX2_33",
+        "CX2_34",
+        "CX2_35",
+        "CX2_36",
+        "CX2_37",
+        "CX2_38"
+      ],
+      "test_cells": [
+        "CS2_33",
+        "CS2_34",
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38"
+      ]
+    },
+    {
+      "name": "NASA_other_cutoffs_to_2.2V",
+      "train_cells": [
+        "B0005",
+        "B0006",
+        "B0018"
+      ],
+      "test_cells": [
+        "B0007"
+      ]
+    }
+  ]
+}
