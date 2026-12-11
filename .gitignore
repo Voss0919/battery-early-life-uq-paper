@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+/data/
+/reports/
+/paper/
+/experiments/*
+!/experiments/split_protocol.json
+/simulations/pybamm/*.parquet
+*.jsonl
+*.zip

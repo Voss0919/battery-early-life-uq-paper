@@ -2,6 +2,8 @@
 
 [下载论文 PDF（A4，11 页）](https://raw.githubusercontent.com/Voss0919/battery-early-life-uq-paper/main/battery-early-life-uq-paper.pdf)
 
+[实验复现步骤](#实验复现)
+
 **Early-life prediction of lithium-ion batteries across operating conditions with electrochemical polarization alignment and uncertainty quantification**
 
 *研究稿 · 2026 年 12 月 · 未经同行评审*
@@ -130,6 +132,37 @@ PICP 为真实值落入闭区间的比例。PINAW 为区间宽度除以该外层
 ## 数据与复现
 
 原始数据由 CALCE 与 NASA PCoE 提供，电芯和来源见 [数据入库与核验](tables/data-acquisition.md)。公开稿附 [固定切分配置](tables/split_protocol.json)、[消融指标](tables/ablation_metrics.csv) 和 [区间指标](tables/uq_metrics.csv)。实验环境为 Windows、Python 3.11.9、PyBaMM 26.11.0.1，PyTorch 在 RTX 4060 CUDA 环境完成验证。独立统计单位为电芯。
+
+## 实验复现
+
+复跑环境为 Windows x64、CPython 3.11.9 x64 和 `uv`。仓库提供带 SHA-256 的[依赖锁](requirements-lock.txt)和[固定切分协议](experiments/split_protocol.json)。锁定版本包括 PyTorch 2.13.0+cu130 和 PyBaMM 26.11.0.1。论文建模脚本使用 CPU，仍需满足锁定 PyTorch wheel 的 Windows 运行依赖。
+
+**1. 克隆仓库。** 在 PowerShell 中运行。
+
+```powershell
+git clone https://github.com/Voss0919/battery-early-life-uq-paper.git
+Set-Location battery-early-life-uq-paper
+```
+
+**2. 在本地准备实测数据。** 按[数据来源与下载清单](tables/data-acquisition.md)获取。仓库中的校验清单用于核对下载文件。
+
+| 数据 | 需要的本地文件 | 相对仓库根目录的放置位置 |
+| --- | --- | --- |
+| NASA FY08Q4 | B0005、B0006、B0007、B0018 的 `.mat`，以及随附 `README.txt` | `data/raw/nasa_pcoe/extracted/fy08q4/` |
+| CALCE CS2 | 官方 `CS2_33.zip` 至 `CS2_38.zip` 解包文件 | `data/raw/calce/cs2/extracted/CS2_编号/` |
+| CALCE CX2 | 官方 `CX2_33.zip` 至 `CX2_38.zip` 解包文件 | `data/raw/calce/cx2/extracted/CX2_编号/` |
+
+解包时保留 ZIP 内部层级。CALCE ZIP 如放在同系列的 `archives/` 下，脚本会将其 SHA-256 与 [CALCE 入库清单](tables/calce-ingest.json)比对。脚本也会校验 5 份 [NASA 入库文件](tables/nasa-ingest.json)。如需重做包含排除电芯的原始工况盘点，另准备 `CX2_16` 并在复跑时加 `-AuditRaw`。
+
+**3. 一键复跑。** 数据就位后，在仓库根目录运行。
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\reproduce.ps1
+```
+
+脚本创建或复用 `.venv`，按锁文件安装依赖，然后依次执行原始数据清洗、早期特征与 SG11/SG21 分析、PyBaMM 机理仿真、数据基线、物理对齐模型、保形区间及消融。已有按此锁文件安装的 Python 环境时，可传入 `-Python <python.exe 路径>` 复用该环境。
+
+生成的指标及逐电芯结果写入 `experiments/`，图表写入 `paper/`，汇总写入 `reports/`。可将 `experiments/ablation_metrics.csv` 和 `experiments/uq_metrics.csv` 与仓库的 [归档消融指标](tables/ablation_metrics.csv)及[归档区间指标](tables/uq_metrics.csv)对照。原始数据、派生数据和会话轨迹保存在本地。
 
 ## 参考文献
 
