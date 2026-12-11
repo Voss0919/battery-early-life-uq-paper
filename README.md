@@ -1,5 +1,7 @@
 # 融合电化学极化对齐与不确定性量化的锂离子电池跨工况早期寿命预测
 
+[下载论文 PDF（A4，11 页）](https://raw.githubusercontent.com/Voss0919/battery-early-life-uq-paper/main/battery-early-life-uq-paper.pdf)
+
 **Early-life prediction of lithium-ion batteries across operating conditions with electrochemical polarization alignment and uncertainty quantification**
 
 *研究稿 · 2026 年 12 月 · 未经同行评审*
